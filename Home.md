@@ -1,4 +1,9 @@
-Welcome to the Electronics wiki!
+I'll use this github project as a central place to organize all of my hobbyist electronics knowledge and projects.
 
 ATtiny85:
-* [CalibrateATtiny85OSCCAL](https://github.com/pepaslabs/CalibrateATtiny85OSCCAL): how to calibrate the internal oscillator of the ATtiny85.
+* [CalibrateATtiny85OSCCAL](https://github.com/pepaslabs/CalibrateATtiny85OSCCAL): Tutorial (with Arduino sketch) on how to calibrate the internal oscillator of the ATtiny85.
+* [ATtiny85SerialHello](https://github.com/pepaslabs/ATtiny85SerialHello): A simple Arduino sketch for the ATtiny85 which prints "hello" repeatedly over a 9600 8N1 software serial connection and blinks an LED.  This should be your first step in getting software serial working on an ATtiny85.
+* [ATtinyPinoutDiscovery](https://github.com/pepaslabs/ATtiny85PinoutDiscovery): Baffled why your ATtiny85 Ardunio sketch doesn't work?  You might just be confused about the pin ordering.  This sketch blinks an LED on each pin, and the number of blinks indicates the Arduino pin number.
+
+LTSpice:
+* [LTSpice-parts](https://github.com/pepaslabs/LTSpice-parts): A collection of parts commonly used by hobbyists with instructions on how to get LTSpice to use them (every 6 months I completely forget how to make LTSpice use 3rd party parts).
