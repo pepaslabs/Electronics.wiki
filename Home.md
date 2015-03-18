@@ -10,4 +10,4 @@ I'll use this github project as a central place to organize all of my hobbyist e
 
 ## Circuit Patterns:
 Inspired by http://www.arachnidlabs.com/blog/2013/10/17/electronics-patterns/
-* [[(Transistor-based)-Capacitor-Multiplier-(Circuit-Pattern)]]
+* [[Capacitor Multiplier|(Transistor-based)-Capacitor-Multiplier-(Circuit-Pattern)]]
