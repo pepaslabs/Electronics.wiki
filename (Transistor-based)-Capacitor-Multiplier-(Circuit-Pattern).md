@@ -17,7 +17,7 @@ It is hobbyist-friendly because it requires only a few cheap, common components,
 
 # When should you I this circuit pattern?
 
-Use this circuit when you have a noisy supply which needs to be cleaned up, because the noise is affecting the performance of your circuit.
+Use this circuit when you have a noisy power supply which is affecting the performance of your circuit.
 
 ## Examples of noisy power supplies which might benefit from this circuit:
 * Flying capacitor chips, like the ICL7660.
