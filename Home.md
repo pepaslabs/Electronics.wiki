@@ -7,3 +7,6 @@ ATtiny85:
 
 LTSpice:
 * [LTSpice-parts](https://github.com/pepaslabs/LTSpice-parts): A collection of parts commonly used by hobbyists with instructions on how to get LTSpice to use them (every 6 months I completely forget how to make LTSpice use 3rd party parts).
+
+Circuit Patterns: (inspired by http://www.arachnidlabs.com/blog/2013/10/17/electronics-patterns/)
+* 
