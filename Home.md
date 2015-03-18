@@ -11,3 +11,7 @@ I'll use this github project as a central place to organize all of my hobbyist e
 ## Circuit Patterns:
 Inspired by http://www.arachnidlabs.com/blog/2013/10/17/electronics-patterns/
 * [[Capacitor Multiplier|(Transistor-based)-Capacitor-Multiplier-(Circuit-Pattern)]]
+
+## Circuits to read later:
+### Power Supply circuits:
+* from eevblog forum user 'blackdog': http://www.bramcam.nl/NA/NA-01-PSU/NA-PSU-SCH-17.gif
