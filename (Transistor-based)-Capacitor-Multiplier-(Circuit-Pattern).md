@@ -1,4 +1,4 @@
-# About
+## About
 
 A (transistor-based) **capacitor multiplier** is technique for implementing an RC (low-pass) filter.
 
@@ -15,24 +15,24 @@ It is hobbyist-friendly because it requires only a few cheap, common components,
 * a 0.1uF ceramic capacitor
 * a 1k resistor
 
-# When should you I this circuit pattern?
+## When should you I this circuit pattern?
 
 Use this circuit when you have a noisy power supply which is affecting the performance of your circuit.
 
-## Examples of noisy power supplies which might benefit from this circuit:
+### Examples of noisy power supplies which might benefit from this circuit:
 * Flying capacitor chips, like the ICL7660.
 * Switch-mode power supplies (including most modern wall warts)
 
-## Examples of clean supplies which probably don't need this circuit:
+### Examples of clean supplies which probably don't need this circuit:
 * Batteries
 * The traditional transformer / linear regulator power supply (including old-school, heavy wall warts)
 
-## Examples of circuits which need a clean power supply:
+### Examples of circuits which need a clean power supply:
 * Circuits which perform analog measurements.  Anything using an ADC or an op amp will benefit from clean supply rails.
 * Audio circuits
 
-## Examples of circuits which don't need a clean power supply:
+### Examples of circuits which don't need a clean power supply:
 * Entirely digital circuits, e.g. an Arduino project with buttons which drives a 16x2 LCD display.
 
-# Resources:
+## Resources:
 * http://en.wikipedia.org/wiki/Capacitance_multiplier
