@@ -1,6 +1,6 @@
 # Optoisolator Characterisation
 
-## Circuit:
+## The Basic Optoisolator Circuit:
 
 ![](images/optos/circuit_A.png)
 
