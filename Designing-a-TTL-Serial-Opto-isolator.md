@@ -1,7 +1,10 @@
 # 4N25 Characterisation
 
 ## 104 μs (~9600 baud):
-![](images/optos/4N25_cktA_104us.png)
+4N25 | LTV-814H
+-----|---------
+![](images/optos/4N25_cktA_104us.png)|![](images/optos/LTV-814H_cktA_104us.png)
+
 
 ## 52 μs (~19200 baud):
 ![](images/optos/4N25_cktA_52us.png)
@@ -18,7 +21,6 @@
 # LTV-814H Characterisation
 
 ## 104 μs (~9600 baud):
-![](images/optos/LTV-814H_cktA_104us.png)
 
 ## 52 μs (~19200 baud):
 ![](images/optos/LTV-814H_cktA_52us.png)
