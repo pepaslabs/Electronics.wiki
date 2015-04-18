@@ -4,6 +4,8 @@
 
 ![](images/optos/circuit_A.png)
 
+[LTSpice schematic for Circuit A](images/optos/circuit_A.asc)
+
 # Square Wave Source:
 
 An Arduino skietch running on an ATtiny85 is used to generate the square waves, with each pin of the ATtiny generating a different frequency.  The firmware toggles a pin twice, waits 1 millisecond, then moves on to the next pin, toggles it twice, etc in a round-robin fashion.
