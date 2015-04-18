@@ -1,5 +1,5 @@
 /*
- ProjectName: description of what the project does.
+ tiny_square_waves.ino: generate square waves at serial baud rates to test optoisolators.
  Copyright Jason Pepas (Pepas Labs, LLC)
  Released under the terms of the MIT License.
  */
@@ -29,12 +29,12 @@
 
 // project pinout:
 //
-//            +--\/--+
-//  (A0) D5  -|1    8|-  Vcc
-//  (A3) D3  -|2    7|-  D2 (A1)   
-//  (A2) D4  -|3    6|-  D1 (PWM)  
-//      GND  -|4    5|-  D0 (PWM)
-//            +------+
+//                         +--\/--+
+//               (A0) D5  -|1    8|-  Vcc
+//    9600 baud  (A3) D3  -|2    7|-  D2 (A1)   115200 baud
+//   19200 baud  (A2) D4  -|3    6|-  D1 (PWM)   57600 baud
+//                   GND  -|4    5|-  D0 (PWM)   38400 baud
+//                         +------+
 
 void setup()
 {
@@ -47,6 +47,7 @@ void setup()
 
 void loop()
 {
+  // 9600 baud
   cli();  
   PORTB |= _BV(ATTINY_PIN_2);
   delayMicroseconds(104);
@@ -59,6 +60,7 @@ void loop()
   
   delay(1);
 
+  // 19200 baud
   cli();  
   PORTB |= _BV(ATTINY_PIN_3);
   delayMicroseconds(52);
@@ -71,6 +73,7 @@ void loop()
   
   delay(1);
 
+  // 38400 baud
   cli();  
   PORTB |= _BV(ATTINY_PIN_5);
   delayMicroseconds(26);
@@ -83,6 +86,7 @@ void loop()
   
   delay(1);
 
+  // 57600 baud
   cli();  
   PORTB |= _BV(ATTINY_PIN_6);
   delayMicroseconds(17);
@@ -95,6 +99,7 @@ void loop()
   
   delay(1);
 
+  // 115200 baud
   cli();  
   PORTB |= _BV(ATTINY_PIN_7);
   delayMicroseconds(8);
