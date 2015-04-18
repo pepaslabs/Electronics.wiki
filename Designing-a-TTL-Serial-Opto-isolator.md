@@ -64,5 +64,5 @@ An Arduino skietch running on an ATtiny85 is used to generate the square waves, 
 
 Take a look at this waveform graph from Sparkfun's excellent *[RS-232 vs. TTL Serial Communication](https://www.sparkfun.com/tutorials/215)* tutorial:
 
-![](images/optos/rs232_vs_ttl_serial_graph.png)
+![](images/optos/ttl-timing.png)
 
