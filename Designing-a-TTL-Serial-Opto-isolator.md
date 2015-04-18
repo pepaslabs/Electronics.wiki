@@ -1,7 +1,16 @@
 # LTV-814H Characterisation
 
+## 104 μs (~9600 baud):
 ![](images/optos/LTV-814H_cktA_104us.png)
+
+## 52 μs (~19200 baud):
 ![](images/optos/LTV-814H_cktA_52us.png)
+
+## 26 μs (~38400 baud):
 ![](images/optos/LTV-814H_cktA_26us.png)
+
+## 17 μs (~57600 baud):
 ![](images/optos/LTV-814H_cktA_17us.png)
+
+## 8 μs (~115200 baud):
 ![](images/optos/LTV-814H_cktA_8us.png)
