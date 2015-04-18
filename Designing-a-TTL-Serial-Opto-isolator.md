@@ -1,5 +1,9 @@
 # Optoisolator Characterisation
 
+## Circuit:
+
+![](images/optos/circuit_A.png)
+
 ## 104 μs (~9600 baud):
 ### 4N25
 ![](images/optos/4N25_cktA_104us.png)
