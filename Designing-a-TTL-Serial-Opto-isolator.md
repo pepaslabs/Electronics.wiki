@@ -1,6 +1,6 @@
 # Optoisolator Characterisation
 
-## Circuit:
+# Circuit A: The Basic Optoisolator Circuit:
 
 ![](images/optos/circuit_A.png)
 
@@ -59,3 +59,10 @@ An Arduino skietch running on an ATtiny85 is used to generate the square waves, 
 ![](images/optos/MCT2_cktA_8us.png)
 ### LTV-814H
 ![](images/optos/LTV-814H_cktA_8us.png)
+
+# Circuit B: Optimizing Idle Power Consumption
+
+Take a look at this waveform graph from Sparkfun's excellent *[RS-232 vs. TTL Serial Communication](https://www.sparkfun.com/tutorials/215)* tutorial:
+
+![](images/optos/rs232_vs_ttl_serial_graph.png)
+
