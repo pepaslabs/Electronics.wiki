@@ -6,6 +6,13 @@
 ![](images/optos/4N25_cktA_104us.png)|![](images/optos/LTV-814H_cktA_104us.png)
 
 
+* 104 μs (~9600 baud):
+** 4N25
+*** ![](images/optos/4N25_cktA_104us.png)
+** LTV-814H
+*** ![](images/optos/LTV-814H_cktA_104us.png)
+
+
 ## 52 μs (~19200 baud):
 ![](images/optos/4N25_cktA_52us.png)
 
