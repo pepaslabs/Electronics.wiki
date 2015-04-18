@@ -8,7 +8,7 @@
 
 An Arduino skietch running on an ATtiny85 is used to generate the square waves, with each pin of the ATtiny generating a different frequency.  The firmware toggles a pin twice, waits 1 millisecond, then moves on to the next pin, toggles it twice, etc in a round-robin fashion.
 
-[](images/optos/tiny_square_waves/tiny_square_waves.ino)
+[tiny_square_waves.ino](images/optos/tiny_square_waves/tiny_square_waves.ino)
 
 ## 104 μs (~9600 baud):
 ### 4N25
