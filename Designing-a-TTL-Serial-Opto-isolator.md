@@ -60,9 +60,19 @@ An Arduino skietch running on an ATtiny85 is used to generate the square waves, 
 ### LTV-814H
 ![](images/optos/LTV-814H_cktA_8us.png)
 
-# Circuit B: Optimizing Idle Power Consumption
+# Circuit B: Idle Power Optimization
 
 Take a look at this waveform graph from Sparkfun's excellent *[RS-232 vs. TTL Serial Communication](https://www.sparkfun.com/tutorials/215)* tutorial:
 
 ![](images/optos/ttl-timing.png)
+
+Note when the line is idle, it is at logic '1' (5V).  This means the LED inside of the optoisolator will be burning power when we *aren't* communicating (which will likely be the majority of the time).
+
+This power consumption can optimize this by inverting the just the *optical* portion of our signal path.  By doing so, the LED will be dark when the line is idle.  If you aren't constantly communicating, this will save a bit of power.
+
+This is accomplished this by adding a PNP transistor in between the microcontroller and the optoisolator.
+
+The signal will need to be inverted a second time on the output side of the optoisolator.  This is accomplished by using a pull-up resistor rather than a pull-down resistor.
+
+Here is Circuit B:
 
