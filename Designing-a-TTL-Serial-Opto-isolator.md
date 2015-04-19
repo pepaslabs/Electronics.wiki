@@ -78,3 +78,7 @@ The signal will need to be inverted a second time on the output side of the opto
 
 Here is Circuit B:
 
+![](images/optos/circuit_B.png)
+
+[LTSpice schematic for Circuit B](images/optos/circuit_B.asc)
+
