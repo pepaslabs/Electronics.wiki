@@ -102,7 +102,7 @@ Here is Circuit B:
 ### 4N25
 ![](images/optos/4N25_cktB_8us.png)
 
-# High Speed: 6N137
+# High(er) Speed: 6N137
 
 The 6N137 is significantly faster than any of the above parts.  It should work well at 115,200 baud.  Here it is in circuit B:
 
