@@ -20,3 +20,13 @@ Alternatively, we can simply parallel the resistors.  This increases power handl
 ![](images/1ohmshunts/0167o.png)
 ![](images/1ohmshunts/0125o.png)
 ![](images/1ohmshunts/01o.png)
+
+# Temperature-Induced Drift
+
+As large currents flow through the shunt, it will dissipate more power, and its temperature will start to rise.  As this happens, its resistance value will start to drift, according to the resistors temperature coefficient.
+
+To calculate the worst-case drift, we need to know the thermal resistance (to ambient) of a 1/4 Watt package.
+According to [the Analog Devices Wiki](http://wiki.analog.com/university/courses/electronics/electronics-lab-resistors):
+
+> For a 1/4-watt resistor of typical size, the thermal resistance is about 125°C/W.
+
