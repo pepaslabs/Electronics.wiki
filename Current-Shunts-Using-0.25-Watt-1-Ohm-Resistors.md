@@ -25,7 +25,16 @@ Alternatively, we can simply parallel the resistors.  This increases power handl
 
 As large currents flow through the shunt, it will dissipate more power, and its temperature will start to rise.  As this happens, its resistance value will start to drift, according to the resistors temperature coefficient.
 
-To calculate the worst-case drift, we need to know the thermal resistance (to ambient) of a 1/4 Watt package.
+To calculate the worst-case drift, we need to know the temperature coefficient of the resistors and the thermal resistance (to ambient) of a 1/4 Watt package.
+
+## Temperature Coefficient
+
+A quick search on Digikey.com reveals that a typical 1/4 Watt 1% metal film resistor has a temperature coefficient of 100ppm/C:
+
+![](images/1ohmshunts/digikey_1pct_metal_film_tempcos.png)
+
+## Thermal Resistance to Ambient
+
 According to [the Analog Devices Wiki](http://wiki.analog.com/university/courses/electronics/electronics-lab-resistors):
 
 > For a 1/4-watt resistor of typical size, the thermal resistance is about 125°C/W.
