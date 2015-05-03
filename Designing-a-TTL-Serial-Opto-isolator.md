@@ -85,49 +85,19 @@ Here is Circuit B:
 ## 104 μs (~9600 baud):
 ### 4N25
 ![](images/optos/4N25_cktB_104us.png)
-### 4N35
-![](images/optos/4N35_cktB_104us.png)
-### MCT2
-![](images/optos/MCT2_cktB_104us.png)
-### LTV-814H
-![](images/optos/LTV-814H_cktB_104us.png)
 
 ## 52 μs (~19200 baud):
 ### 4N25
 ![](images/optos/4N25_cktB_52us.png)
-### 4N35
-![](images/optos/4N35_cktB_52us.png)
-### MCT2
-![](images/optos/MCT2_cktB_52us.png)
-### LTV-814H
-![](images/optos/LTV-814H_cktB_52us.png)
 
 ## 26 μs (~38400 baud):
 ### 4N25
 ![](images/optos/4N25_cktB_26us.png)
-### 4N35
-![](images/optos/4N35_cktB_26us.png)
-### MCT2
-![](images/optos/MCT2_cktB_26us.png)
-### LTV-814H
-![](images/optos/LTV-814H_cktB_26us.png)
 
 ## 17 μs (~57600 baud):
 ### 4N25
 ![](images/optos/4N25_cktB_17us.png)
-### 4N35
-![](images/optos/4N35_cktB_17us.png)
-### MCT2
-![](images/optos/MCT2_cktB_17us.png)
-### LTV-814H
-![](images/optos/LTV-814H_cktB_17us.png)
 
 ## 8 μs (~115200 baud):
 ### 4N25
 ![](images/optos/4N25_cktB_8us.png)
-### 4N35
-![](images/optos/4N35_cktB_8us.png)
-### MCT2
-![](images/optos/MCT2_cktB_8us.png)
-### LTV-814H
-![](images/optos/LTV-814H_cktB_8us.png)
