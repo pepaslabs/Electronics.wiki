@@ -101,3 +101,12 @@ Here is Circuit B:
 ## 8 μs (~115200 baud):
 ### 4N25
 ![](images/optos/4N25_cktB_8us.png)
+
+# High Speed: 6N137
+
+The 6N137 is significantly faster than any of the above parts.  It should work well at 115,200 baud.  Here it is in circuit B:
+
+## 8 μs (~115200 baud):
+### 6N137
+![](images/optos/6N137_cktB_8us_1.png)
+![](images/optos/6N137_cktB_8us_2.png)
