@@ -17,4 +17,4 @@ Inspired by http://www.arachnidlabs.com/blog/2013/10/17/electronics-patterns/
 * from eevblog forum user 'blackdog': http://www.bramcam.nl/NA/NA-01-PSU/NA-PSU-SCH-17.gif
 
 ### Documents to read later:
-* Analog Devices *Electronics I and II* online course
+* [Analog Devices *Electronics I and II* online course](http://wiki.analog.com/university/courses/electronics/text/electronics-toc)
