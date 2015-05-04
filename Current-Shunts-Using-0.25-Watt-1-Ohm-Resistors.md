@@ -43,4 +43,6 @@ According to [the Analog Devices Wiki](http://wiki.analog.com/university/courses
 
 Let's calculate the drift at max load (1/4 Watt).
 
-At **250mW**, the resistor will rise by **31.25°C** (0.25W * 125°C/W), which will cause a drift of **3125ppm** (31.25°C * 100ppm/°C), which is **0.3125%**, or a resistance of **0.9966875** to **1.003125 Ohms**.
+At **250mW**, the resistor will rise by **31.25°C** (0.25W * 125°C/W), which will cause a drift of **3125ppm** (31.25°C * 100ppm/°C), which is **0.3125%**, resulting in a resistance of **0.996875** to **1.003125 Ohms**.
+
+Combining this with the initial tolerance of 1%, we get a worst-case drift of 1.013125 to 0.986875 Ohms.
