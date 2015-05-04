@@ -39,3 +39,8 @@ According to [the Analog Devices Wiki](http://wiki.analog.com/university/courses
 
 > For a 1/4-watt resistor of typical size, the thermal resistance is about 125°C/W.
 
+## Calculating Temperature-Induced Drift
+
+Let's calculate the drift at max load (1/4 Watt).
+
+At 250mW, the resistor will rise by *31.25°C* (0.25W * 125°C/W), which will cause a drift of *3125ppm* (31.25°C * 100ppm/°C), which is *0.3125%*, or a resistance of *1.0 +/- 0.003125 Ohms*.
