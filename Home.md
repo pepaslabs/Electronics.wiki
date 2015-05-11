@@ -16,6 +16,7 @@ Inspired by http://www.arachnidlabs.com/blog/2013/10/17/electronics-patterns/
 
 ### Power Supply circuits:
 * from eevblog forum user 'blackdog': http://www.bramcam.nl/NA/NA-01-PSU/NA-PSU-SCH-17.gif
+* from eevblog forum user 'void_error': http://www.eevblog.com/forum/projects/high-side-current-sense-circuit-jelly-bean-parts-only/msg577224/#msg577224
 
 ### Analog circuits:
 * go through the Seven Fourty Fun LTSpice model of the uA741 op amp: https://github.com/OpenAnalog/SevenFortyFun
