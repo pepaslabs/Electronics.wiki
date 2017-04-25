@@ -13,3 +13,4 @@ EEVBlog forum threads on component temperature control / volt-nutting:
 
 - https://www.eevblog.com/forum/projects/thermistor-temp-controller/
 - https://www.eevblog.com/forum/projects/rtd-pt1000-circuits/
+- https://www.eevblog.com/forum/beginners/using-diodes-for-subtraction/
