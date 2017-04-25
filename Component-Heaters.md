@@ -23,3 +23,6 @@ Circuit approaches:
 Thermistors:
 - Tayda has 10k thermistors as cheap as $0.12: https://www.taydaelectronics.com/thermistors/10k-ohm-ntc-thermistor-5mm.html
 - Digikey's cheapest through-hole thermistor appears to be $0.43: https://www.digikey.com/product-detail/en/cantherm/MF52A2103J3470/317-1258-ND/1191033
+
+Temperature sensor calibration:
+- https://edwardmallon.wordpress.com/2015/03/30/using-ds18b20-one-wire-sensors-to-make-a-diy-thermistor-string-pt-2-calibration/
