@@ -14,3 +14,12 @@ EEVBlog forum threads on component temperature control / volt-nutting:
 - https://www.eevblog.com/forum/projects/thermistor-temp-controller/
 - https://www.eevblog.com/forum/projects/rtd-pt1000-circuits/
 - https://www.eevblog.com/forum/beginners/using-diodes-for-subtraction/
+
+Circuit approaches:
+- Thermistors
+- RTD's
+- Temperature sensing IC's
+
+Thermistors:
+- Tayda has 10k thermistors as cheap as $0.12: https://www.taydaelectronics.com/thermistors/10k-ohm-ntc-thermistor-5mm.html
+- Digikey's cheapest through-hole thermistor appears to be $0.43: https://www.digikey.com/product-detail/en/cantherm/MF52A2103J3470/317-1258-ND/1191033
