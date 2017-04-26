@@ -32,3 +32,4 @@ Temperature sensor calibration:
 - https://learn.adafruit.com/calibrating-sensors/two-point-calibration
 - https://learn.adafruit.com/calibrating-sensors/multi-point-curve-fitting
 - https://en.wikipedia.org/wiki/International_Temperature_Scale_of_1990
+- [An Investigation of the Stability of Thermistors](http://nvlpubs.nist.gov/nistpubs/jres/83/jresv83n3p247_A1b.pdf)
