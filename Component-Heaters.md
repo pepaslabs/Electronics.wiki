@@ -26,3 +26,4 @@ Thermistors:
 
 Temperature sensor calibration:
 - https://edwardmallon.wordpress.com/2015/03/30/using-ds18b20-one-wire-sensors-to-make-a-diy-thermistor-string-pt-2-calibration/
+- https://learn.adafruit.com/calibrating-sensors
