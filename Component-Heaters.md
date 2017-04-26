@@ -31,3 +31,4 @@ Temperature sensor calibration:
 - https://learn.adafruit.com/calibrating-sensors/single-point-calibration
 - https://learn.adafruit.com/calibrating-sensors/two-point-calibration
 - https://learn.adafruit.com/calibrating-sensors/multi-point-curve-fitting
+- https://en.wikipedia.org/wiki/International_Temperature_Scale_of_1990
